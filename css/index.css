@@ -1,0 +1,19 @@
+.container {
+  height: 100vh;
+}
+
+.login-form,
+.register-form,
+.welcome {
+  max-width: 450px;
+}
+#transfar-to-register,
+#transfar-to-login {
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+#transfar-to-register:hover,
+#transfar-to-login:hover {
+  text-decoration: underline !important;
+}
